@@ -26,7 +26,7 @@ psicológicas, asegurando la sostenibilidad financiera de la plataforma.
 *  Brindar acceso a consultas psicológicas en línea con psicólogos profesionales, mediante un sistema de reservas en línea que facilite la 
 programación de sesiones, tanto presenciales como virtuales, y garantice un seguimiento personalizado.
 
-   ## 1.3 Alcance
+   ## 1.4 Alcance
 
 El alcance de PsicoRed está inicialmente centrado en la ciudad de Tacna, ofreciendo una plataforma digital que proporciona contenido educativo 
 sobre salud mental y servicios psicológicos en línea. A través de suscripción, los usuarios podrán acceder a artículos, herramientas terapéuticas 
