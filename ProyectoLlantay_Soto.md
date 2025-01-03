@@ -6,7 +6,7 @@
 
    ### 1.1 Definición del problema
 
-El principal problema que PsicoRed busca resolver es la falta de acceso fácil y confiable a servicios psicológicos en línea, así como la dificultad de los usuarios para encontrar recursos educativos y terapéuticos validados por profesionales. A pesar de la creciente demanda por contenidos sobre salud mental, muchas personas se sienten perdidas al momento de buscar orientación confiable, y a menudo enfrentan barreras económicas, geográficas o de tiempo para acceder a consultas psicológicas.
+El principal problema del Blog PsicoRed busca resolver es la falta de acceso fácil y confiable a servicios psicológicos en línea, así como la dificultad de los usuarios para encontrar recursos educativos y terapéuticos validados por profesionales. A pesar de la creciente demanda por contenidos sobre salud mental, muchas personas se sienten perdidas al momento de buscar orientación confiable, y a menudo enfrentan barreras económicas, geográficas o de tiempo para acceder a consultas psicológicas.
 
 Por otro lado, muchos usuarios no tienen claro cómo empezar un proceso terapéutico y necesitan una plataforma que les ofrezca información verificada y conexión directa con profesionales. Sin embargo, los servicios de psicología, al ser altamente especializados, requieren una compensación adecuada para los psicólogos
 
