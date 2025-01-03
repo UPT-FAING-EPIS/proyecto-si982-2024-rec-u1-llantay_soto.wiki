@@ -1,6 +1,6 @@
 ### TITULO: 
-        BLOG PISCORED
 
+*** BLOG PISCORED
 1. Introducción
 
    1.1 Definición del problema
