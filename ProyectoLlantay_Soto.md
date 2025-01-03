@@ -49,5 +49,16 @@ Los interesados en PsicoRed tienen diversas necesidades clave: los usuarios requ
 PsicoRed se posiciona como una plataforma innovadora que integra servicios psicológicos y recursos educativos sobre salud mental, ofreciendo a los usuarios un acceso fácil y privado a consultas terapéuticas en línea y contenido especializado. Su enfoque está en facilitar la interacción entre pacientes y psicólogos, eliminando barreras geográficas y económicas, mientras promueve la normalización de la salud mental. Con un modelo de suscripción y pago por sesión, PsicoRed busca convertirse en una solución accesible, confiable y sostenible, inicialmente en Tacna, con miras a expandirse a otras regiones.
 
   ### 3.2 Costos y precios
+Resumen de los Costos en Soles:
+Costo de infraestructura en Azure: S/. 242.26 - S/. 390.24 por 2 meses.
+Costo de desarrollo: S/. 2000 por 2 meses. 
 
   ### 3.3 Licenciamiento e instalación
+Terraform: Licencia gratuita 
+Cuenta en Azure: Cuenta gratuita con créditos de $200 USD 
+Editor de Código: Visual Studio Code (gratis).
+Node.js y NPM: Gratis.
+Frameworks de Desarrollo Web: React, Vue.js, Angular (todos gratuitos).
+Base de Datos: MySQL/PostgreSQL (gratis), o Azure SQL Database (pago por uso).
+Servicios de Alojamiento en Azure: App Service (pago por uso), o servicios de terceros como Netlify/Vercel.
+Herramientas de pruebas y monitoreo: Gratis (Postman, Sentry, Azure Monitor).
