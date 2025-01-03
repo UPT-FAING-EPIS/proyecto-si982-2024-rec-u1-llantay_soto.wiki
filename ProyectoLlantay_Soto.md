@@ -46,6 +46,8 @@
    2.1 Resumen de necesidades de los interesados
 
    2.2 Roadmap del producto
+![Roadmap](https://github.com/user-attachments/assets/2584d1d6-c2ba-4eca-b06d-aadeb98b8740)
+
 
 3. Estudio de Factibilidad
 
